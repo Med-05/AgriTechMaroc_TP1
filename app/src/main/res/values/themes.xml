@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : themes.xml
+ Description : Thème global de l'application (NoActionBar pour utiliser notre Toolbar)
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<resources>
+    <!-- Thème NoActionBar recommandé dans le cours pour utiliser une Toolbar personnalisée -->
+    <style name="Base.Theme.AgriTechMaroc" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryDark">@color/green_dark</item>
+        <item name="colorAccent">@color/green_accent</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:statusBarColor">@color/green_dark</item>
+    </style>
+
+    <style name="Theme.AgriTechMaroc" parent="Base.Theme.AgriTechMaroc" />
+</resources>

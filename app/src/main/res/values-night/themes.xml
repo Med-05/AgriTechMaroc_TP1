@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : values-night/themes.xml
+ Description : Thème de l'application en mode nuit (cohérent avec le thème clair)
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<resources>
+    <style name="Base.Theme.AgriTechMaroc" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryDark">@color/green_dark</item>
+        <item name="colorAccent">@color/green_accent</item>
+    </style>
+</resources>

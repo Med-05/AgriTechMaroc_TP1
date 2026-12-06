@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : menu_popup_history.xml
+ Description : PopupMenu pour gérer la liste des diagnostics dans HistoryActivity
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_ajouter_exemple"
+        android:title="Ajouter exemple (Rouille du blé)" />
+    <item
+        android:id="@+id/popup_supprimer_dernier"
+        android:title="Supprimer le dernier élément" />
+    <item
+        android:id="@+id/popup_reinitialiser"
+        android:title="Réinitialiser la liste" />
+</menu>

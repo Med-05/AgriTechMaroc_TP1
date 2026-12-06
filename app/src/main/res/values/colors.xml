@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : colors.xml
+ Description : Centralisation des couleurs de l'application AgriTech Maroc
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<resources>
+    <!-- Palette principale AgriTech Maroc -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#4CAF50</color>
+    <color name="green_accent">#388E3C</color>
+    <color name="green_surface">#E8F5E9</color>
+    <color name="green_border">#A5D6A7</color>
+
+    <!-- Couleurs neutres et textes -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background_light">#F5F7F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Couleurs d'état -->
+    <color name="error_red">#D32F2F</color>
+    <color name="warning_orange">#F57C00</color>
+    <color name="info_blue">#1976D2</color>
+</resources>

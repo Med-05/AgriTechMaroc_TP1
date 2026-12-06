@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : strings.xml
+ Description : Centralisation de tous les textes de l'application
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<resources>
+    <string name="app_name">AgriTech Maroc</string>
+    <string name="app_subtitle">Diagnostic Phytosanitaire Intelligent</string>
+
+    <!-- Écran de démarrage (SplashActivity) -->
+    <string name="splash_slogan">Protégez vos cultures dès aujourd\'hui</string>
+    <string name="splash_description">Suivi sanitaire des parcelles et diagnostic rapide pour les agriculteurs marocains.</string>
+    <string name="btn_commencer">Commencer</string>
+
+    <!-- Écran de connexion (LoginActivity) -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Marhba bik f AgriTech Maroc</string>
+    <string name="hint_phone">Numéro de téléphone (ex: 0612345678)</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="label_role">Votre profil :</string>
+    <string name="role_agriculteur">Agriculteur</string>
+    <string name="role_expert">Expert Agronome</string>
+    <string name="chk_remember">Se souvenir de moi</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="link_register">Pas encore de compte ? S\'inscrire</string>
+    <string name="err_champs_vides">Veuillez remplir tous les champs</string>
+    <string name="err_password_court">Le mot de passe doit contenir au moins 5 caractères</string>
+
+    <!-- Écran d'inscription (RegisterActivity) -->
+    <string name="register_title">Inscription</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="hint_nom">Nom</string>
+    <string name="label_region">Région agricole :</string>
+    <string name="chk_conditions">J\'accepte les conditions d\'utilisation</string>
+    <string name="err_conditions">Veuillez accepter les conditions d\'utilisation</string>
+    <string name="btn_register">Créer mon compte</string>
+    <string name="link_login">Déjà un compte ? Se connecter</string>
+
+    <!-- Écran d'accueil (MainActivity) -->
+    <string name="title_accueil">Tableau de bord</string>
+    <string name="welcome_default">Marhba dans AgriTech Maroc !</string>
+    <string name="btn_nouveau_diag">NOUVEAU DIAGNOSTIC 🌿</string>
+    <string name="btn_voir_historique">VOIR L\'HISTORIQUE</string>
+    <string name="btn_mon_profil">Mon Profil</string>
+    <string name="btn_actions_rapides">Actions rapides</string>
+    <string name="lifecycle_label">État du cycle de vie :</string>
+    <string name="btn_deconnexion_upper">DÉCONNEXION</string>
+
+    <!-- Barre de navigation inférieure -->
+    <string name="nav_accueil">Accueil</string>
+    <string name="nav_historique">Historique</string>
+    <string name="nav_diagnostic">Diagnostic</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Menu d'options & PopupMenu -->
+    <string name="menu_profil">Profil</string>
+    <string name="menu_apropos">À propos</string>
+    <string name="menu_deconnexion">Déconnexion</string>
+    <string name="popup_diag_rapide">Diagnostic rapide</string>
+    <string name="popup_historique">Voir l\'historique</string>
+    <string name="popup_aide">Aide terrain</string>
+
+    <!-- Écran Diagnostic (DiagnosticActivity) -->
+    <string name="title_diagnostic">Nouveau Diagnostic</string>
+    <string name="btn_nouveau_diag_camera">NOUVEAU DIAGNOSTIC 📷</string>
+    <string name="diag_camera_hint">Prenez une photo de la plante malade pour lancer le diagnostic.</string>
+    <string name="label_date_releve">Date et heure du relevé :</string>
+    <string name="btn_analyser_photo">ANALYSER LA PLANTE</string>
+    <string name="err_no_camera">Aucune application appareil photo disponible sur cet appareil</string>
+    <string name="err_camera_permission">Permission caméra requise pour prendre une photo</string>
+    <string name="err_photo_requise">Veuillez d\'abord prendre une photo de la plante</string>
+    <string name="label_culture">1. Choisissez la culture :</string>
+    <string name="label_symptomes">2. Symptômes observés :</string>
+    <string name="symptome_taches">Taches brunes sur feuilles</string>
+    <string name="symptome_jaune">Jaunissement généralisé</string>
+    <string name="symptome_poudre">Poudre blanche (Oïdium / Mildiou)</string>
+    <string name="symptome_fletrissement">Flétrissement des tiges</string>
+    <string name="label_photo">3. Aperçu de la feuille :</string>
+    <string name="btn_choisir_photo">Choisir une image exemple</string>
+    <string name="label_date_heure">4. Date et heure du relevé :</string>
+    <string name="btn_choisir_date">Choisir une date</string>
+    <string name="btn_choisir_heure">Choisir une heure</string>
+    <string name="aucune_date">Aucune date sélectionnée</string>
+    <string name="aucune_heure">Aucune heure sélectionnée</string>
+    <string name="btn_analyser">Lancer l\'analyse</string>
+
+    <!-- Écran Résultat (ResultActivity) -->
+    <string name="title_resultat">Résultat du Diagnostic</string>
+    <string name="fiche_titre">Fiche technique du diagnostic</string>
+    <string name="col_champ">Paramètre</string>
+    <string name="col_valeur">Valeur</string>
+    <string name="label_maladie">Maladie</string>
+    <string name="label_culture_res">Culture</string>
+    <string name="label_score">Score IA</string>
+    <string name="label_gravite">Gravité</string>
+    <string name="label_date_res">Date</string>
+    <string name="label_statut">Statut</string>
+    <string name="label_traitement">Traitement recommandé :</string>
+    <string name="btn_escalade">Demander avis d\'un expert</string>
+    <string name="btn_retour_accueil">Retour à l\'accueil</string>
+
+    <!-- Écran Historique (HistoryActivity) -->
+    <string name="title_historique">Historique &amp; Maladies</string>
+    <string name="hint_nouvelle_maladie">Ajouter une observation (ex: Rouille brune)</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="btn_options_liste">Options liste</string>
+    <string name="info_clic_liste">Astuce : Touchez une ligne pour voir les détails ou supprimer.</string>
+
+    <!-- Écran Profil (ProfileActivity) -->
+    <string name="title_profile">Mon Profil</string>
+    <string name="label_cultures_suivies">Mes cultures suivies (choix multiple) :</string>
+    <string name="btn_enregistrer_cultures">Enregistrer mes cultures</string>
+    <string name="btn_quitter_session">Se déconnecter</string>
+
+    <!-- Boîtes de dialogue -->
+    <string name="dialog_confirm_titre">Confirmation</string>
+    <string name="dialog_logout_msg">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="dialog_oui">Oui</string>
+    <string name="dialog_non">Non</string>
+    <string name="dialog_annuler">Annuler</string>
+    <string name="dialog_supprimer">Supprimer</string>
+</resources>

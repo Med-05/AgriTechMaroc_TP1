@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : menu_popup_accueil.xml
+ Description : PopupMenu associé au bouton Actions rapides de MainActivity
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_diag_rapide"
+        android:title="@string/popup_diag_rapide" />
+    <item
+        android:id="@+id/popup_historique"
+        android:title="@string/popup_historique" />
+    <item
+        android:id="@+id/popup_aide"
+        android:title="@string/popup_aide" />
+</menu>

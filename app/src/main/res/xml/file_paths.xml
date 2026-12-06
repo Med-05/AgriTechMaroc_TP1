@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : AgriTech Maroc
+ Fichier : file_paths.xml
+ Description : Chemins FileProvider pour les photos capturées par la caméra
+ Responsable(s) :
+ - Azalmi Aboubaker
+ - Jakani Mohamed
+-->
+<paths>
+    <external-files-path name="my_images" path="Pictures" />
+</paths>
